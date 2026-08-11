@@ -1,0 +1,16 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Notification Ops</title><link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <main>
+    <header><div><span class="eyebrow">ASYNC OPERATIONS</span><h1>Notification Ops</h1><p>Visão em tempo real do pipeline de entrega</p></div><div class="live"><i></i> Atualização automática</div></header>
+    <section class="cards" id="cards"></section>
+    <section class="panel">
+      <div class="panel-head"><div><h2>Atividade recente</h2><p>Últimas notificações processadas</p></div><button onclick="load()">Atualizar</button></div>
+      <div class="table-wrap"><table><thead><tr><th>Evento</th><th>Canal</th><th>Destinatário</th><th>Status</th><th>Tentativas</th><th>Horário</th><th></th></tr></thead><tbody id="rows"></tbody></table></div>
+    </section>
+  </main><script src="/app.js"></script>
+</body></html>
